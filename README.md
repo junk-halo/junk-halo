@@ -1,3 +1,9 @@
+<sub>﹡the "seperate the art from the artist" excuse doesnt work when youre funding anti-trans movements, <a href="https://www.nacionale.com/en/articles/why-are-people-boycotting-hbo-harry-potter-series-jk-rowling-views-explained">boycott harry potter</a></sub>
+
+<sup></sup>
+
+
+
 <div align="center">
 <table>
   <tr>
